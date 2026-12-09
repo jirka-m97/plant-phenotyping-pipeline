@@ -43,7 +43,7 @@ The repository is intended as a resource for researchers and engineers in plant 
 plant-phenotyping-pipeline/
 ├── multispectral_pipeline/   # Multispectral imaging, segmentation, and NDVI-based health assessment
 ├── photogrammetry_pipeline/  # Robotic arm control, turntable control, RGB camera, and 3D reconstruction
-├── 3D-NVDI_pipeline/         # Radiometric calibration, four-band composites, and NDVI projection onto the 3D mesh
+├── 3D-NDVI_pipeline/         # Radiometric calibration, four-band composites, and NDVI projection onto the 3D mesh
 ├── LICENSE
 └── README.md
 ```
@@ -53,7 +53,8 @@ plant-phenotyping-pipeline/
 ## Requirements
 
 ### Multispectral pipeline
-- MATLAB R2021b or later
+- Image acquisition: Python 3.x, Pleora eBUS SDK, OpenCV, NumPy
+- Post-processing: MATLAB R2021b or later
 - Deep Learning Toolbox
 - Computer Vision Toolbox
 - Deep Learning Toolbox Model for ResNet-50 Network (Add-On)
@@ -63,6 +64,7 @@ plant-phenotyping-pipeline/
 - Python 3.8 or later
 - [Agisoft Metashape Professional](https://www.agisoft.com/downloads/installer/) 
 - [Daheng Galaxy SDK](https://en.daheng-imaging.com/list-57-1.html) (for RGB camera control)
+- Arduino IDE or `arduino-cli` (for uploading the turntable sketches)
 
 ### 3D NDVI pipeline
 - MATLAB R2022a or later

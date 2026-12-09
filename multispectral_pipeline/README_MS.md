@@ -6,6 +6,8 @@ This folder contains scripts for multispectral image acquisition, calibration, a
 
 ## 1. Image acquisition pipeline
 
+Script: `camera_control_and_acquisition.py`
+
 ### Core functionality
 - Automatic device detection and connection via the GigE Vision interface.
 - Stream negotiation, packet size optimisation, and buffer allocation.
