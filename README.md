@@ -141,6 +141,8 @@ Mach J., Krauz L., Páta P., Halecký M. (2024) Development of low-cost multifun
 
 Mach J., Svatý Z., Šoupa O., Nouzovský L., Halecký M. (2025) Implementation of an SfM-MVS-based photogrammetry approach for detailed 3D reconstruction of plants. *Plant Methods*, 21, 1-24, [https://doi.org/10.21203/rs.3.rs-7178236/v1](https://doi.org/10.21203/rs.3.rs-7178236/v1)
 
+Mach J., Fous K., Svatý Z., Dušek M., Schmidt D., Brányik T., Halecký M. (2026) Assessing the suitability of a developed photogrammetric and multispectral method for detecting biostimulant effects on plants. *Plant Methods*, 22, 94, [https://doi.org/10.1186/s13007-026-01578-7](https://doi.org/10.1186/s13007-026-01578-7)
+
 ---
 
 ## License

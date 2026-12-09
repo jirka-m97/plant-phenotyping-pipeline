@@ -3,7 +3,7 @@
   "__header_author": "Jiří Mach (UCT Prague, Faculty of Food and Biochemical Technology, Laboratory of Bioengineering)",
   "__header_licence": "Apache 2.0",
   "__header_date": "2025-09-18",
-  "__header_description": "Defines user-adjustable parameters for the automated photogrammetry pipeline."
+  "__header_description": "Defines user-adjustable parameters for the automated photogrammetry pipeline.",
  
   "_1st_section": "=== User inputs ===",
   "FOLDER_AMOUNT": 2,

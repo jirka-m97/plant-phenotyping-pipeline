@@ -47,7 +47,7 @@ from single_capture import capture_single_image
 
 ## QR code
 ROB_POS  = "./P_QR"
-ARDUINO_ZERO = "./turntable_zero_position.ino"
+ARDUINO_ZERO = "./turntable_zero.ino"
 ARDUINO_PORT = "COM5"  # adjust COM port if needed
 fqbn         = "arduino:avr:uno"
 BASE_FOLDER  = "<PHOTOGRAM_SOURCE_DATA>"
@@ -57,7 +57,7 @@ QR_EXPOSURE  = 180_000
 USE_QR = True
 
 ## Continuous rotation — turntable
-ARDUINO_CON = "./turntable_continuous_rotation.ino"
+ARDUINO_CON = "./turntable_continuous.ino"
 
 ## Image capture
 IMG_EXPOSURE = 50_000

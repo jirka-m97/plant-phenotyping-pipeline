@@ -69,8 +69,8 @@ Installable with `pip`:
 - `arduino_upload.py` → provides the function `upload_arduino` for flashing Arduino sketches
 
 ### Arduino scripts
-- `turntable_continuous_rotation.ino` → Arduino sketch for continuous rotation of the turntable
-- `turntable_zero_position.ino` → Arduino sketch for setting the turntable to its zero position
+- `turntable_continuous.ino` → Arduino sketch for continuous rotation of the turntable
+- `turntable_zero.ino` → Arduino sketch for setting the turntable to its zero position
 - `coordinates.txt` → coordinates of 16 circular 12-bit coded reference markers placed on the turntable lid, used for camera alignment and workspace scaling in
 
 ### Metashape calibration XML file
