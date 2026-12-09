@@ -135,7 +135,7 @@ We also acknowledge the technical support provided by:
 
 ## Related publications
 
-Mach J. Development of a multisensor system for plant phenotyping and the evaluation of biostimulant effects. Doctoral thesis, University of Chemistry and Technology Prague.
+Mach J. Development of a multisensor system for plant phenotyping and the evaluation of biostimulant effects. Doctoral thesis (not yet defended), University of Chemistry and Technology Prague.
 
 Mach J., Krauz L., Páta P., Halecký M. (2024) Development of low-cost multifunctional robotic apparatus for high-throughput plant phenotyping. *Smart Agricultural Technology*, 9, 1-17, [https://doi.org/10.1016/j.atech.2024.100654](https://doi.org/10.1016/j.atech.2024.100654)
 
